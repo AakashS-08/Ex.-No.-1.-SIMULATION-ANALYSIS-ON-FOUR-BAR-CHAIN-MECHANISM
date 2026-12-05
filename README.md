@@ -29,8 +29,8 @@
 
 
 
-### Name:
-### Register Number: 
+### Name:AAKASH.S
+### Register Number: 26013846
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
